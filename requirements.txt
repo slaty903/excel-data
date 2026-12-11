@@ -1,0 +1,7 @@
+flet>=1.0
+openpyxl
+xlrd
+jdatetime
+fpdf2
+uharfbuzz
+pillow
